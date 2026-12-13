@@ -14,6 +14,7 @@ try:
 except InsufficientFundsError as e:
     print(f"Error name: {type(e).__name__}")
     print(f"Error: {e}")
+    raise
 except Exception as e:
     print(f"Error name: {type(e).__name__}")
     print(f"Error: {e}")
